@@ -84,7 +84,7 @@ In a preregistered, grouped-split, paired-bootstrap comparison on AnuraSet, AST 
 
 ## Data and code availability
 
-AnuraSet is available from Zenodo (DOI: 10.5281/zenodo.8342596) under the license terms declared by its creators; attribution to Cañas et al. (2023) follows the stricter CC BY declaration, because the Zenodo record declares CC BY whereas the Scientific Data paper declares data CC0. The preregistration, split, extractor and parity records are available at OSF DOI: 10.17605/OSF.IO/XHVU4. Analysis scripts, frozen summaries, test results and hashes will be deposited in a public repository before submission. The related systematic-review preprint is available at DOI: 10.32942/X2VX12; empirical results reported here are not contained in that preprint.
+AnuraSet is available from Zenodo (DOI: 10.5281/zenodo.8342596) under the license terms declared by its creators; attribution to Cañas et al. (2023) follows the stricter CC BY declaration, because the Zenodo record declares CC BY whereas the Scientific Data paper declares data CC0. The preregistration, split, extractor and parity records are available at OSF DOI: 10.17605/OSF.IO/XHVU4. Analysis scripts, frozen summaries, test results and hashes are available at https://github.com/lewanelfort/cnn14-vs-ast-anuraset. The related systematic-review preprint is available at DOI: 10.32942/X2VX12; empirical results reported here are not contained in that preprint.
 
 ## Funding
 
