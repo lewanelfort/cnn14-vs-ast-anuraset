@@ -1,0 +1,201 @@
+{
+  "mode": "parity",
+  "segments": [
+    {
+      "wav": "anuraset/audio/INCT17/INCT17_20191113_040000_0_3.wav",
+      "recording_id": "INCT17_20191113_040000",
+      "partition": "train",
+      "start_s": 0,
+      "end_s": 3
+    },
+    {
+      "wav": "anuraset/audio/INCT17/INCT17_20191113_040000_1_4.wav",
+      "recording_id": "INCT17_20191113_040000",
+      "partition": "train",
+      "start_s": 1,
+      "end_s": 4
+    },
+    {
+      "wav": "anuraset/audio/INCT17/INCT17_20191113_040000_2_5.wav",
+      "recording_id": "INCT17_20191113_040000",
+      "partition": "train",
+      "start_s": 2,
+      "end_s": 5
+    }
+  ],
+  "extractor_sha256": "88bfa5e19c3aa4698b55807c383c3888ddb6f355f2f440807aa257e2a793125b",
+  "probe_param_counts": {
+    "cnn14": {
+      "linear": 86058,
+      "attentive": 88106
+    },
+    "ast": {
+      "linear": 32298,
+      "attentive": 33066
+    }
+  },
+  "torch": "2.11.0+cu128",
+  "device": "cuda",
+  "arms": {
+    "cnn14": {
+      "checkpoint": {
+        "path": "checkpoints\\Cnn14_16k_mAP=0.438.pth",
+        "sha256": "e2ee543a27919542c2ea03eabaa70b24dcd4e6c8e05621de6b67a94e4c5058e6",
+        "load_report": {
+          "matched": 80,
+          "skipped_shape": [
+            "fc_audioset.weight",
+            "fc_audioset.bias"
+          ],
+          "missing": []
+        }
+      },
+      "logmel_db": {
+        "mean": -35.774959564208984,
+        "std": 13.101940155029297,
+        "min": -68.34515380859375,
+        "max": 4.331513404846191,
+        "shape": [
+          3,
+          64,
+          301,
+          1
+        ]
+      },
+      "post_bn0": {
+        "mean": -0.6009682416915894,
+        "std": 0.85452800989151,
+        "min": -3.219630241394043,
+        "max": 1.7041771411895752,
+        "shape": [
+          3,
+          64,
+          301,
+          1
+        ]
+      },
+      "post_bn0_per_segment": [
+        {
+          "mean": -0.624381422996521,
+          "std": 0.8604039549827576,
+          "min": -2.7762343883514404,
+          "max": 1.6928225755691528,
+          "shape": [
+            64,
+            301,
+            1
+          ]
+        },
+        {
+          "mean": -0.6118701696395874,
+          "std": 0.8465010523796082,
+          "min": -3.219630241394043,
+          "max": 1.6996424198150635,
+          "shape": [
+            64,
+            301,
+            1
+          ]
+        },
+        {
+          "mean": -0.5666530728340149,
+          "std": 0.8555854558944702,
+          "min": -3.197506904602051,
+          "max": 1.7041771411895752,
+          "shape": [
+            64,
+            301,
+            1
+          ]
+        }
+      ],
+      "tokens": {
+        "mean": 0.007634361274540424,
+        "std": 0.028966033831238747,
+        "min": 0.0,
+        "max": 0.4942651391029358,
+        "shape": [
+          3,
+          9,
+          2048
+        ]
+      },
+      "expected_post_bn0": "media perto de 0, desvio perto de 1"
+    },
+    "ast": {
+      "checkpoint": {
+        "path": "checkpoints\\audioset_10_10_0.4593.pth",
+        "sha256": "dd1042f2a5a283e6fbe5f914678e3ec3ffefe21235c8eec38d186bd7bd6aa995",
+        "load_report": {
+          "matched": 153,
+          "skipped_shape": [],
+          "missing": []
+        }
+      },
+      "post_normalization": {
+        "mean": -0.2403504103422165,
+        "std": 0.4253930449485779,
+        "min": -1.277593731880188,
+        "max": 0.76002037525177,
+        "shape": [
+          3,
+          298,
+          128
+        ]
+      },
+      "post_normalization_per_segment": [
+        {
+          "mean": -0.24767892062664032,
+          "std": 0.42637765407562256,
+          "min": -1.277593731880188,
+          "max": 0.7448552250862122,
+          "shape": [
+            298,
+            128
+          ]
+        },
+        {
+          "mean": -0.24409238994121552,
+          "std": 0.42350661754608154,
+          "min": -1.277593731880188,
+          "max": 0.7582672834396362,
+          "shape": [
+            298,
+            128
+          ]
+        },
+        {
+          "mean": -0.22927989065647125,
+          "std": 0.4260765314102173,
+          "min": -1.277593731880188,
+          "max": 0.76002037525177,
+          "shape": [
+            298,
+            128
+          ]
+        }
+      ],
+      "tokens": {
+        "mean": 0.028968174010515213,
+        "std": 0.9277810454368591,
+        "min": -8.956292152404785,
+        "max": 12.310396194458008,
+        "shape": [
+          3,
+          29,
+          768
+        ]
+      },
+      "expected_post_normalization": "media perto de 0, desvio perto de 0,5",
+      "torchaudio": {
+        "version": "2.11.0+cu128",
+        "max_abs_diff_per_segment": [
+          0.0010322332382202148,
+          0.0010318756103515625,
+          0.001031041145324707
+        ],
+        "max_abs_diff": 0.0010322332382202148
+      }
+    }
+  }
+}

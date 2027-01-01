@@ -1,0 +1,34 @@
+| Code | Species | Test positive recordings | Bootstrap replicas without positive (%) | CNN14 attentive AP | AST attentive AP | Delta attentive | CNN14 linear AP | AST linear AP | Delta linear |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ADEDIP | Adenomera diptyx | 3 | 4.0 | 0.1625 | 0.2159 | +0.0534 | 0.2024 | 0.2427 | +0.0403 |
+| ADEMAR | Adenomera marmorata | 3 | 5.4 | 0.0108 | 0.0113 | +0.0005 | 0.0114 | 0.0097 | -0.0018 |
+| BOAALB | Boana albopunctata | 24 | 0.0 | 0.8747 | 0.9058 | +0.0311 | 0.8600 | 0.9137 | +0.0536 |
+| BOAALM | Boana albomarginata | 14 | 0.0 | 0.8228 | 0.9180 | +0.0952 | 0.8891 | 0.9160 | +0.0268 |
+| BOABIS | Boana bischoffi | 51 | 0.0 | 0.8657 | 0.8820 | +0.0163 | 0.8691 | 0.8977 | +0.0285 |
+| BOAFAB | Boana faber | 21 | 0.0 | 0.8626 | 0.8813 | +0.0186 | 0.8595 | 0.8809 | +0.0214 |
+| BOALEP | Boana leptolineata | 5 | 0.4 | 0.0659 | 0.2385 | +0.1726 | 0.0880 | 0.2369 | +0.1489 |
+| BOALUN | Boana lundii | 11 | 0.0 | 0.7319 | 0.8466 | +0.1147 | 0.7184 | 0.8413 | +0.1229 |
+| BOAPRA | Boana prasina | 7 | 0.1 | 0.2395 | 0.6155 | +0.3760 | 0.2436 | 0.6768 | +0.4332 |
+| BOARAN | Boana raniceps | 3 | 4.9 | 0.1303 | 0.1949 | +0.0646 | 0.1613 | 0.2509 | +0.0896 |
+| DENCRU | Dendropsophus cruzi | 10 | 0.0 | 0.2272 | 0.3658 | +0.1386 | 0.2840 | 0.3991 | +0.1151 |
+| DENMIN | Dendropsophus minutus | 37 | 0.0 | 0.8110 | 0.9233 | +0.1123 | 0.8253 | 0.9338 | +0.1085 |
+| DENNAH | Dendropsophus nahdereri | 4 | 2.1 | 0.6540 | 0.7903 | +0.1362 | 0.7575 | 0.8090 | +0.0515 |
+| DENNAN | Dendropsophus nanus | 25 | 0.0 | 0.7674 | 0.7952 | +0.0278 | 0.7941 | 0.8283 | +0.0342 |
+| ELABIC | Elachistocleis bicolor | 9 | 0.0 | 0.2236 | 0.3963 | +0.1728 | 0.2315 | 0.3892 | +0.1577 |
+| ELAMAT | Elachistocleis matogrosso | 9 | 0.0 | 0.1950 | 0.6772 | +0.4822 | 0.2110 | 0.6759 | +0.4649 |
+| LEPFUS | Leptodactylus fuscus | 4 | 2.1 | 0.1410 | 0.3441 | +0.2031 | 0.3139 | 0.3386 | +0.0247 |
+| LEPLAB | Leptodactylus labyrinthicus | 6 | 0.2 | 0.8039 | 0.9149 | +0.1110 | 0.8064 | 0.9346 | +0.1283 |
+| LEPLAT | Leptodactylus latrans | 19 | 0.0 | 0.6951 | 0.8389 | +0.1438 | 0.7325 | 0.8517 | +0.1193 |
+| LEPNOT | Leptodactylus notoaktites | 5 | 0.8 | 0.3211 | 0.3477 | +0.0266 | 0.3526 | 0.3652 | +0.0126 |
+| LEPPOD | Leptodactylus podicipinus | 23 | 0.0 | 0.8112 | 0.8610 | +0.0498 | 0.8643 | 0.8765 | +0.0122 |
+| PHYALB | Physalaemus albonotatus | 40 | 0.0 | 0.8850 | 0.9516 | +0.0666 | 0.8933 | 0.9525 | +0.0592 |
+| PHYCUV | Physalaemus cuvieri | 32 | 0.0 | 0.7405 | 0.8309 | +0.0904 | 0.8069 | 0.8262 | +0.0193 |
+| PHYDIS | Phyllomedusa distincta | 11 | 0.0 | 0.6627 | 0.8395 | +0.1767 | 0.7501 | 0.8376 | +0.0875 |
+| PHYMAR | Physalaemus marmoratus | 3 | 4.7 | 0.0449 | 0.3780 | +0.3331 | 0.1100 | 0.3940 | +0.2839 |
+| PHYNAT | Physalaemus nattereri | 3 | 5.0 | 0.3761 | 0.9155 | +0.5394 | 0.5086 | 0.9319 | +0.4234 |
+| PHYSAU | Phyllomedusa sauvagii | 12 | 0.0 | 0.5198 | 0.7430 | +0.2233 | 0.5396 | 0.7236 | +0.1840 |
+| PITAZU | Pithecopus azureus | 38 | 0.0 | 0.7992 | 0.8883 | +0.0891 | 0.8395 | 0.9027 | +0.0632 |
+| RHIICT | Rhinella icterica | 5 | 0.6 | 0.9387 | 0.9422 | +0.0036 | 0.9580 | 0.9499 | -0.0080 |
+| SCIFUV | Scinax fuscovarius | 23 | 0.0 | 0.8090 | 0.8181 | +0.0091 | 0.8119 | 0.8125 | +0.0006 |
+| SCIPER | Scinax perereca | 30 | 0.0 | 0.7739 | 0.9158 | +0.1419 | 0.8139 | 0.9162 | +0.1023 |
+| SPHSUR | Sphaenorhynchus surdus | 63 | 0.0 | 0.9556 | 0.9712 | +0.0157 | 0.9639 | 0.9716 | +0.0077 |
