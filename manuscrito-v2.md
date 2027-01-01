@@ -50,7 +50,7 @@ An implementation deviation was detected and corrected before the test set was o
 
 Metrics were class-mean average precision (cmAP), micro-averaged mean average precision (micro-mAP, pooling all segment-species decisions) and macro-F1 over the 32 eligible species. Average precision used uninterpolated step integration of the precision-recall curve. Point estimates are means across the three seeds; standard deviations across seeds describe optimization variability only and are not generalization intervals.
 
-Uncertainty for AST minus CNN14 contrasts used a paired bootstrap over one-minute test recordings with 2,000 replicas and bootstrap seed 20270101. The same resampled recordings were used for both models, and the delta was averaged across the three seeds within each replica. Intervals are 95% percentile intervals. If a bootstrap replica contained no positive recording for a species, that species was excluded from that replica's macro mean; the largest affected share was ADEMAR at 5.4% of replicas, consistent with its three positive test recordings.
+Uncertainty for AST minus CNN14 contrasts used a paired bootstrap over one-minute test recordings with 2,000 replicas and bootstrap seed 20270101. The same resampled recordings were used for both models, and the delta was averaged across the three seeds within each replica. Intervals are 95% percentile intervals. If a bootstrap replica contained no positive recording for a species, that species was excluded from that replica's cmAP mean, while undefined per-species F1 terms in a replica were set to zero in macro-F1; the largest affected share was ADEMAR at 5.4% of replicas, consistent with its three positive test recordings.
 
 ## 3. Results
 
